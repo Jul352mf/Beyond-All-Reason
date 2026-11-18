@@ -109,7 +109,8 @@ return {
 - A type that overlaps an existing one becomes a parameter on it, or is narrowed until they differ.
   Add no type that no mission needs, or that only forwards a call-in.
 - The call-in key is one `api_missions_triggers.lua` already forwards, an engine call-in or a
-  synthetic one (`DetectionUpdate`, `CountdownTick`, `CountdownEnded`); otherwise add the gadget
+  synthetic one (`DetectionUpdate`, `CountdownTick`, `CountdownEnded`, `VariablesInitialized`,
+  `VariableWritten`); otherwise add the gadget
   call-in plus its `dispatchConditionCallin` line.
 - `dispatchConditionCallin` runs a handler once per trigger of its type, passing
   `(trigger, triggerID, context, ...call-in args)`, and does not filter for you. An omitted filter
